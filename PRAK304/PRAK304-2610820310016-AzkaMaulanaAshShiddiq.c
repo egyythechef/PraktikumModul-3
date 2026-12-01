@@ -13,7 +13,7 @@ int main(){
     else if(a > 10 && a < 20){
         printf("Belasan");
     }
-    else if(a >= 20 && a < 99 || a == 10){
+    else if(a >= 20 && a < 100 || a == 10){
         printf("Puluhan");
     }
     else{
